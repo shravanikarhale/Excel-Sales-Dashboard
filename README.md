@@ -1,6 +1,6 @@
 # EXCEL SALES DASHBOARD
 
-## 📌 Task 1- Excel Sales Dashboard
+##  Task 1- Excel Sales Dashboard
 
 An interactive **Microsoft Excel Sales Dashboard** developed using the **Superstore Sales Dataset**. This task demonstrates data cleaning, analysis, and visualization using Pivot Tables, Pivot Charts, Slicers, and Conditional Formatting.
 
